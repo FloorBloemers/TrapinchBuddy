@@ -1,0 +1,8 @@
+// create virtual environment
+py -3.14 -m venv .venv
+
+// active venv
+source .venv/Scripts/activate
+
+// build
+python -m PyInstaller --clean --onefile --windowed --name TrapinchBuddy --add-data "trapinch.png;." --add-data "trapinch_shiny.png;." buddy.py
