@@ -6,3 +6,6 @@ source .venv/Scripts/activate
 
 // build
 python -m PyInstaller --clean --onefile --windowed --name TrapinchBuddy --add-data "trapinch.png;." --add-data "trapinch_shiny.png;." buddy.py
+
+// copy to root
+cp dist/TrapinchBuddy.exe .
