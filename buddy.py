@@ -64,7 +64,7 @@ class TrapinchBuddy(QWidget):
             self.update()
 
         elif event.key() == Qt.Key.Key_Escape:
-            self.close()
+            QApplication.quit()
 
 
 if __name__ == "__main__":
@@ -74,5 +74,8 @@ if __name__ == "__main__":
     buddy.show()
     buddy.activateWindow()
     buddy.setFocus()
+    
+    # quit
+    app.setQuitOnLastWindowClosed(True)
 
     sys.exit(app.exec())
